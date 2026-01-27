@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="ja" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KEITA KOMOTO | Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;900&family=Noto+Sans+JP:wght@300;400;700&display=swap" rel="stylesheet">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['"Noto Sans JP"', 'sans-serif'],
+                        montserrat: ['"Montserrat"', 'sans-serif'],
+                    },
+                    colors: {
+                        dark: '#0f172a',
+                        card: '#1e293b',
+                        accent: '#38bdf8', // Light Blue
+                        primary: '#6366f1', // Indigo
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* カスタムスクロールバー */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #0f172a;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #334155;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #475569;
+        }
+
+        .glass-panel {
+            background: rgba(30, 41, 59, 0.7);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+        }
+
+        .text-gradient {
+            background: linear-gradient(to right, #38bdf8, #818cf8);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+    </style>
+</head>
+<body class="bg-dark text-slate-300 font-sans antialiased selection:bg-accent selection:text-dark">
+
+    <header class="fixed w-full top-0 z-50 glass-panel border-b border-slate-800">
+        <div class="container mx-auto px-6 h-20 flex justify-between items-center">
+            <a href="#" class="font-montserrat font-bold text-2xl text-white tracking-widest">
+                K.KOMOTO<span class="text-accent">.</span>
+            </a>
+            <nav class="hidden md:flex space-x-8">
+                <a href="#about" class="hover:text-accent transition-colors text-sm tracking-wider uppercase">About</a>
+                <a href="#works" class="hover:text-accent transition-colors text-sm tracking-wider uppercase">Works</a>
+                <a href="#skills" class="hover:text-accent transition-colors text-sm tracking-wider uppercase">Skills</a>
+                <a href="#contact" class="px-5 py-2 border border-accent text-accent hover:bg-accent hover:text-dark transition-all duration-300 text-sm font-bold rounded-sm">
+                    CONTACT
+                </a>
+            </nav>
+            <button class="md:hidden text-white text-2xl">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <section class="relative h-screen flex items-center justify-center overflow-hidden">
+        <div class="absolute top-0 left-0 w-full h-full overflow-hidden -z-10">
+            <div class="absolute top-1/4 left-1/4 w-96 h-96 bg-primary/20 rounded-full blur-[100px]"></div>
+            <div class="absolute bottom-1/4 right-1/4 w-80 h-80 bg-accent/10 rounded-full blur-[80px]"></div>
+        </div>
+
+        <div class="container mx-auto px-6 text-center z-10">
+            <p class="font-montserrat text-accent tracking-[0.3em] mb-4 text-sm md:text-base animate-pulse">WEB ARCHITECT / CREATOR</p>
+            <h1 class="font-montserrat font-black text-5xl md:text-7xl lg:text-8xl text-white mb-6 leading-tight">
+                DIGITAL <br>
+                <span class="text-gradient">EXPERIENCE</span>
+            </h1>
+            <p class="max-w-2xl mx-auto text-slate-400 mb-10 text-sm md:text-base leading-relaxed">
+                クリエイティブとテクノロジーの融合。<br>
+                ブランドの持つポテンシャルを最大限に引き出す、<br>
+                没入感のあるWeb体験を構築します。
+            </p>
+            <div class="flex justify-center gap-6">
+                <a href="#works" class="group relative px-8 py-3 bg-white text-dark font-bold overflow-hidden rounded-sm">
+                    <span class="relative z-10 group-hover:text-white transition-colors">VIEW WORKS</span>
+                    <div class="absolute inset-0 bg-accent transform scale-x-0 group-hover:scale-x-100 transition-transform origin-left duration-300"></div>
+                </a>
+            </div>
+        </div>
+
+        <div class="absolute bottom-10 left-1/2 transform -translate-x-1/2 animate-bounce">
+            <i class="fas fa-chevron-down text-slate-500 text-xl"></i>
+        </div>
+    </section>
+
+    <section id="about" class="py-24 bg-dark relative">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col md:flex-row items-center gap-12">
+                <div class="w-full md:w-1/2">
+                    <div class="relative">
+                        <img src="https://placehold.co/600x600/1e293b/38bdf8?text=Profile+Image" alt="Keita Komoto" class="rounded-lg shadow-2xl shadow-accent/20 w-full object-cover aspect-square grayscale hover:grayscale-0 transition duration-500">
+                        <div class="absolute -bottom-6 -right-6 w-24 h-24 bg-accent/10 backdrop-blur-md border border-accent/20 rounded-full flex items-center justify-center">
+                            <i class="fas fa-code text-accent text-2xl"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="w-full md:w-1/2">
+                    <h2 class="font-montserrat font-bold text-4xl text-white mb-8 border-l-4 border-accent pl-6">
+                        BACKGROUND
+                    </h2>
+                    <div class="space-y-6 text-slate-400">
+                        <p>
+                            はじめまして、Keita Komotoです。<br>
+                            これまで数多くのWebサイト制作、デザイン、ディレクションに携わってきました。
+                        </p>
+                        <p>
+                            「Career Eight Lemon」にて公開している通り、多岐にわたるプロジェクトで培った経験を活かし、単に見栄えが良いだけでなく、ビジネスの成果に直結する戦略的なWeb構築を得意としています。
+                        </p>
+                        <div class="mt-8 pt-8 border-t border-slate-800">
+                            <a href="https://career-eight-lemon.vercel.app/keitakomoto/ffffffff-ffff-7fff-bfff-ffffffffffff" target="_blank" class="inline-flex items-center text-accent hover:text-white transition-colors">
+                                <span class="mr-2">View Full Resume</span>
+                                <i class="fas fa-external-link-alt text-sm"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="works" class="py-24 bg-[#0b1120]">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <span class="text-accent font-montserrat tracking-widest text-sm font-bold">PORTFOLIO</span>
+                <h2 class="text-3xl md:text-5xl font-bold text-white mt-2">SELECTED WORKS</h2>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-10">
+
+                <article class="group relative rounded-xl overflow-hidden glass-panel hover:border-accent/50 transition-all duration-300">
+                    <div class="h-64 overflow-hidden relative">
+                        <img src="https://placehold.co/800x500/1e293b/ffffff?text=Snow+Spec+Website" alt="Snow Spec" class="w-full h-full object-cover transform group-hover:scale-110 transition duration-700">
+                        <div class="absolute inset-0 bg-dark/60 opacity-0 group-hover:opacity-100 transition duration-300 flex items-center justify-center">
+                            <a href="https://www.snow-spec.com/" target="_blank" class="px-6 py-2 border border-white text-white rounded-full hover:bg-white hover:text-dark transition">
+                                Visit Site
+                            </a>
+                        </div>
+                    </div>
+                    <div class="p-8">
+                        <div class="flex justify-between items-center mb-4">
+                            <h3 class="text-2xl font-bold text-white">Snow Spec</h3>
+                            <span class="text-xs font-bold px-2 py-1 bg-accent/10 text-accent rounded">Production</span>
+                        </div>
+                        <p class="text-slate-400 mb-6 text-sm">
+                            スノーボード・ウィンタースポーツ関連のWebサイト構築。
+                            ブランドの世界観を表現し、ユーザーを雪山へと誘う没入感のあるデザインを実現。
+                        </p>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="text-xs text-slate-500 bg-slate-800 px-2 py-1 rounded">#WebDesign</span>
+                            <span class="text-xs text-slate-500 bg-slate-800 px-2 py-1 rounded">#Branding</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="group relative rounded-xl overflow-hidden glass-panel hover:border-accent/50 transition-all duration-300">
+                    <div class="h-64 overflow-hidden relative">
+                        <img src="https://placehold.co/800x500/1e293b/ffffff?text=Cobolab+Website" alt="Cobolab" class="w-full h-full object-cover transform group-hover:scale-110 transition duration-700">
+                        <div class="absolute inset-0 bg-dark/60 opacity-0 group-hover:opacity-100 transition duration-300 flex items-center justify-center">
+                            <a href="https://www.cobolab.net/" target="_blank" class="px-6 py-2 border border-white text-white rounded-full hover:bg-white hover:text-dark transition">
+                                Visit Site
+                            </a>
+                        </div>
+                    </div>
+                    <div class="p-8">
+                        <div class="flex justify-between items-center mb-4">
+                            <h3 class="text-2xl font-bold text-white">Cobolab</h3>
+                            <span class="text-xs font-bold px-2 py-1 bg-accent/10 text-accent rounded">Production</span>
+                        </div>
+                        <p class="text-slate-400 mb-6 text-sm">
+                            クリエイティブ・ラボの公式サイト構築。
+                            コラボレーションとイノベーションをテーマに、信頼性と先進性を兼ね備えたUI/UXデザインを提供。
+                        </p>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="text-xs text-slate-500 bg-slate-800 px-2 py-1 rounded">#Development</span>
+                            <span class="text-xs text-slate-500 bg-slate-800 px-2 py-1 rounded">#Creative</span>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="py-24 bg-dark relative overflow-hidden">
+        <div class="absolute right-0 top-1/2 w-64 h-64 bg-accent/5 rounded-full blur-[80px]"></div>
+
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col md:flex-row items-center">
+                <div class="w-full md:w-1/3 mb-12 md:mb-0">
+                    <h2 class="font-montserrat font-bold text-4xl text-white mb-6">
+                        TECHNICAL<br><span class="text-accent">STACK</span>
+                    </h2>
+                    <p class="text-slate-400">
+                        モダンな開発環境と堅実なデザインツールを駆使し、
+                        ハイパフォーマンスなWebサイトを提供します。
+                    </p>
+                </div>
+                <div class="w-full md:w-2/3 md:pl-16">
+                    <div class="grid grid-cols-2 md:grid-cols-3 gap-6">
+                        <div class="p-6 bg-slate-800/50 border border-slate-700 rounded-lg hover:border-accent transition duration-300 group">
+                            <i class="fab fa-html5 text-3xl text-orange-500 mb-4 group-hover:scale-110 transition-transform block"></i>
+                            <h3 class="text-white font-bold mb-1">HTML/CSS</h3>
+                            <p class="text-xs text-slate-500">Semantic & Responsive</p>
+                        </div>
+                        <div class="p-6 bg-slate-800/50 border border-slate-700 rounded-lg hover:border-accent transition duration-300 group">
+                            <i class="fab fa-js text-3xl text-yellow-400 mb-4 group-hover:scale-110 transition-transform block"></i>
+                            <h3 class="text-white font-bold mb-1">JavaScript</h3>
+                            <p class="text-xs text-slate-500">Interactive Logic</p>
+                        </div>
+                        <div class="p-6 bg-slate-800/50 border border-slate-700 rounded-lg hover:border-accent transition duration-300 group">
+                            <i class="fab fa-react text-3xl text-cyan-400 mb-4 group-hover:scale-110 transition-transform block"></i>
+                            <h3 class="text-white font-bold mb-1">React / Next.js</h3>
+                            <p class="text-xs text-slate-500">Modern Framework</p>
+                        </div>
+                        <div class="p-6 bg-slate-800/50 border border-slate-700 rounded-lg hover:border-accent transition duration-300 group">
+                            <i class="fab fa-wordpress text-3xl text-blue-500 mb-4 group-hover:scale-110 transition-transform block"></i>
+                            <h3 class="text-white font-bold mb-1">WordPress</h3>
+                            <p class="text-xs text-slate-500">CMS Development</p>
+                        </div>
+                        <div class="p-6 bg-slate-800/50 border border-slate-700 rounded-lg hover:border-accent transition duration-300 group">
+                            <i class="fas fa-paint-brush text-3xl text-pink-500 mb-4 group-hover:scale-110 transition-transform block"></i>
+                            <h3 class="text-white font-bold mb-1">UI/UX Design</h3>
+                            <p class="text-xs text-slate-500">Figma / Adobe XD</p>
+                        </div>
+                         <div class="p-6 bg-slate-800/50 border border-slate-700 rounded-lg hover:border-accent transition duration-300 group">
+                            <i class="fas fa-server text-3xl text-green-500 mb-4 group-hover:scale-110 transition-transform block"></i>
+                            <h3 class="text-white font-bold mb-1">Infrastructure</h3>
+                            <p class="text-xs text-slate-500">Vercel / AWS</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="py-24 bg-gradient-to-b from-dark to-slate-900">
+        <div class="container mx-auto px-6 max-w-4xl text-center">
+            <h2 class="font-montserrat font-bold text-4xl text-white mb-6">
+                LET'S <span class="text-accent">COLLABORATE</span>
+            </h2>
+            <p class="text-slate-400 mb-10">
+                新しいプロジェクトのご相談、お見積もりなど、お気軽にご連絡ください。<br>
+                共に素晴らしいWeb体験を創り上げましょう。
+            </p>
+
+            <div class="p-10 glass-panel rounded-2xl">
+                <form class="space-y-6 text-left">
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div>
+                            <label class="block text-slate-400 text-sm mb-2">Name</label>
+                            <input type="text" class="w-full bg-slate-800/50 border border-slate-700 text-white rounded p-3 focus:outline-none focus:border-accent transition-colors">
+                        </div>
+                        <div>
+                            <label class="block text-slate-400 text-sm mb-2">Email</label>
+                            <input type="email" class="w-full bg-slate-800/50 border border-slate-700 text-white rounded p-3 focus:outline-none focus:border-accent transition-colors">
+                        </div>
+                    </div>
+                    <div>
+                        <label class="block text-slate-400 text-sm mb-2">Message</label>
+                        <textarea rows="5" class="w-full bg-slate-800/50 border border-slate-700 text-white rounded p-3 focus:outline-none focus:border-accent transition-colors"></textarea>
+                    </div>
+                    <div class="text-center">
+                        <button type="button" class="px-10 py-3 bg-accent text-dark font-bold rounded hover:bg-white hover:scale-105 transition-all duration-300 shadow-lg shadow-accent/20">
+                            SEND MESSAGE
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-8 bg-dark border-t border-slate-800">
+        <div class="container mx-auto px-6 flex flex-col md:flex-row justify-between items-center">
+            <p class="text-slate-500 text-sm">© 2024 KEITA KOMOTO. All Rights Reserved.</p>
+            <div class="flex space-x-6 mt-4 md:mt-0">
+                <a href="#" class="text-slate-400 hover:text-white transition-colors"><i class="fab fa-twitter text-xl"></i></a>
+                <a href="#" class="text-slate-400 hover:text-white transition-colors"><i class="fab fa-github text-xl"></i></a>
+                <a href="#" class="text-slate-400 hover:text-white transition-colors"><i class="fab fa-instagram text-xl"></i></a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
